@@ -1,0 +1,413 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffaf3;
+    color: #172b4d;
+    transition: 0.3s;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: #ffffff;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #172b4d;
+}
+
+.logo span {
+    color: #f28c28;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #172b4d;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #f28c28;
+}
+
+.theme-btn {
+    border: none;
+    background: #fff2df;
+    padding: 10px 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+/* Hero */
+.hero {
+    min-height: 480px;
+    background:
+        linear-gradient(rgba(15, 35, 65, 0.55),
+        rgba(15, 35, 65, 0.55)),
+        url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 60px 7%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tagline {
+    color: #f28c28;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero-text {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.explore-btn {
+    display: inline-block;
+    text-decoration: none;
+    background: #f28c28;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.explore-btn:hover {
+    background: #dc7512;
+}
+
+/* Promo */
+.promo-section {
+    margin: 35px 7%;
+    padding: 25px;
+    background: #fff0d9;
+    border-left: 6px solid #f28c28;
+    border-radius: 12px;
+}
+
+.promo-section h2 {
+    margin-bottom: 10px;
+}
+
+#promoMessage {
+    font-size: 17px;
+    color: #6b4b24;
+}
+
+/* Preferences */
+.preferences {
+    text-align: center;
+    padding: 40px 7%;
+}
+
+.preferences h2 {
+    margin-bottom: 10px;
+}
+
+.preferences > p {
+    margin-top: 12px;
+    color: #68758a;
+}
+
+.preference-controls {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+select {
+    padding: 12px;
+    border-radius: 7px;
+    border: 1px solid #d5dce5;
+    background: white;
+    cursor: pointer;
+}
+
+.preference-controls button {
+    padding: 12px 20px;
+    background: #172b4d;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.preference-controls button:hover {
+    background: #f28c28;
+}
+
+/* Destinations */
+.destinations-section {
+    padding: 50px 7%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+}
+
+.refresh-btn {
+    background: #172b4d;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.refresh-btn:hover {
+    background: #f28c28;
+}
+
+.filter-area {
+    margin: 25px 0;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.filter-area label {
+    font-weight: bold;
+}
+
+/* Destination Cards */
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.destination-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.destination-card:hover {
+    transform: translateY(-7px);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.country {
+    color: #f28c28;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.description {
+    line-height: 1.6;
+    color: #68758a;
+    margin-bottom: 15px;
+}
+
+.card-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.price {
+    color: #f28c28;
+    font-size: 19px;
+}
+
+.book-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 7px;
+    background: #172b4d;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.book-btn:hover {
+    background: #f28c28;
+}
+
+/* Status Messages */
+.status-message {
+    text-align: center;
+    padding: 25px;
+    color: #68758a;
+}
+
+.error-message {
+    text-align: center;
+    color: red;
+    margin: 15px 0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    background: #172b4d;
+    color: white;
+}
+
+footer h2 {
+    color: #f28c28;
+    margin-bottom: 12px;
+}
+
+footer p {
+    margin: 10px 0;
+}
+
+/* Dark Mode */
+.dark-mode {
+    background: #101827;
+    color: #f1f5f9;
+}
+
+.dark-mode .navbar {
+    background: #1e293b;
+}
+
+.dark-mode .logo,
+.dark-mode nav a {
+    color: #f1f5f9;
+}
+
+.dark-mode .preferences > p {
+    color: #cbd5e1;
+}
+
+.dark-mode .destination-card {
+    background: #1e293b;
+    color: #f1f5f9;
+}
+
+.dark-mode .description {
+    color: #cbd5e1;
+}
+
+.dark-mode .promo-section {
+    background: #263449;
+}
+
+.dark-mode #promoMessage {
+    color: #f1f5f9;
+}
+
+.dark-mode select {
+    background: #1e293b;
+    color: white;
+    border-color: #475569;
+}
+
+.dark-mode .theme-btn {
+    background: #334155;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .destination-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 15px;
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .destination-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .preference-controls {
+        flex-direction: column;
+    }
+
+    .preference-controls select,
+    .preference-controls button {
+        width: 100%;
+    }
+}
